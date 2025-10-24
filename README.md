@@ -1,2 +1,6 @@
-# Full-Stack-2
-Full-stack e-commerce demo with .NET 8 (Onion + CQRS + JWT + Redis) &amp; Next.js 14 (App Router, i18n, RTK, SSR)
+# Fullstack E-Commerce (Advanced Task)
+
+Bu proje, .NET 8 (Onion + CQRS + JWT + Redis) mimarisi ile geliştirilmiş bir backend
+ve Next.js 14 (App Router, RTK, i18n, SSR) frontend içeren ileri seviye bir full-stack uygulamadır.
+
+**Branch:** `test/v1.0.0`
